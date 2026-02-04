@@ -1,0 +1,18 @@
+{
+  "action_space": {
+    "steering_angle": {
+      "high": 30.0,
+      "low": -30.0
+    },
+    "speed": {
+      "high": 1.2,
+      "low": 0.6
+    }
+  },
+  "action_space_type": "continuous",
+  "sensor": ["STEREO_CAMERAS", "LIDAR"],
+  "neural_network": "DEEP_CONVOLUTIONAL_NETWORK_SHALLOW",
+  "version": "4"
+}
+
+
